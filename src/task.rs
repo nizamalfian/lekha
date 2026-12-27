@@ -19,6 +19,7 @@ impl TaskList {
 
     pub fn load() -> Result<Self> {
         if !Path::new(Self::FILE_PATH).exists() {
+            println!("Failed to load file, path {} does not exit", Self::FILE_PATH);
             return Ok(Self::default());
         }
 
