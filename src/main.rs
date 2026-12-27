@@ -41,11 +41,4 @@ fn main() {
             remove_task(&mut tasks, id);
         }
     }
-
-    add_task(&mut tasks, "Tugas 1".to_string());
-    add_task(&mut tasks, "Tugas 2".to_string());
-    add_task(&mut tasks, "Tugas 3".to_string());
-    mark_done(&mut tasks, 1);
-    remove_task(&mut tasks, 2);
-    list_tasks(&mut tasks);
 }
