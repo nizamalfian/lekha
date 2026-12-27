@@ -1,6 +1,8 @@
 # lekha
 
-Simple to-do app for the terminal, built with Rust.
+**lekha** refers to a Sanskrit/Indic-derived word which means "writing," "script," or "letter".
+
+This is a simple to-do app for the terminal, built with Rust.
 
 ## Requirements
 
