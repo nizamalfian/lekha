@@ -1,5 +1,5 @@
 use clap::Parser;
-use mytodo::{run, Cli};
+use lekha::{run, Cli};
 
 fn main() -> anyhow::Result<()> {
     let cli = Cli::parse();

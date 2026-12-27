@@ -5,7 +5,7 @@ use anyhow::{Context, Result};
 use clap::{Parser, Subcommand};
 
 #[derive(Parser)]
-#[command(name = "mytodo", version = "1.0", about = "Simple to-do app")]
+#[command(name = "lekha", version = "1.0", about = "Simple to-do app built with Rust")]
 pub struct Cli {
     #[command(subcommand)]
     pub command: Commands,
