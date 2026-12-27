@@ -15,7 +15,7 @@ pub struct TaskList {
 }
 
 impl TaskList {
-    const FILE_PATH: &'static str = "/resources/tasks.json";
+    const FILE_PATH: &'static str = "resources/tasks.json";
 
     pub fn load() -> Result<Self> {
         if !Path::new(Self::FILE_PATH).exists() {
